@@ -1,0 +1,170 @@
+{
+  "project_info": {
+    "project_number": "786574941246",
+    "project_id": "store-app-1fd6c",
+    "storage_bucket": "store-app-1fd6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786574941246:android:43944b19556cf20fe1c56f",
+        "android_client_info": {
+          "package_name": "com.example.cwt_ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786574941246-kpulg3nm33uvjm2nuirgv61ccn8vv51q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cwt_ecommerce_app",
+            "certificate_hash": "59ee428f53bfeb49a44c5e299e849a577c3d5d74"
+          }
+        },
+        {
+          "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTxfDcJbEqC_RJjS4OVo65E5SbL1-zcD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "786574941246-114d756gmpd7ej3g5oufmv9c3safo6sf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ytEcommerceAdminPanel"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786574941246:android:9a8138524e84be68e1c56f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_31"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786574941246-ko4ss7tegops7qt8ts507og8jutoi0tu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_31",
+            "certificate_hash": "965daac7dc9259ad4bb8fd20e0899155a4dccc67"
+          }
+        },
+        {
+          "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTxfDcJbEqC_RJjS4OVo65E5SbL1-zcD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "786574941246-114d756gmpd7ej3g5oufmv9c3safo6sf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ytEcommerceAdminPanel"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786574941246:android:e8325afea48c1712e1c56f",
+        "android_client_info": {
+          "package_name": "com.example.yourapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTxfDcJbEqC_RJjS4OVo65E5SbL1-zcD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "786574941246-114d756gmpd7ej3g5oufmv9c3safo6sf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ytEcommerceAdminPanel"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786574941246:android:17742bddb36b89e7e1c56f",
+        "android_client_info": {
+          "package_name": "com.example.yt_ecommerce_admin_panel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTxfDcJbEqC_RJjS4OVo65E5SbL1-zcD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786574941246-vm2ba9effas4dqc2s4ck2k81noajm87l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "786574941246-114d756gmpd7ej3g5oufmv9c3safo6sf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ytEcommerceAdminPanel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

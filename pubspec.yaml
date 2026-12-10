@@ -1,0 +1,129 @@
+name: cwt_ecommerce_app
+description: A new Flutter project.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Utility Packages
+  http: ^1.2.1
+  intl: ^0.20.2
+  lottie: ^3.1.0 # OR RIVE
+  shimmer: ^3.0.0
+  logger: ^2.2.0
+  flutter_svg: ^2.0.10+1
+  image_picker: ^1.1.0
+  url_launcher: ^6.3.1
+  connectivity_plus: ^6.0.3
+  cached_network_image: ^3.3.1
+  flutter_native_splash: ^2.4.0
+  smooth_page_indicator: ^1.1.0
+  wakelock_plus: ^1.2.11 
+
+  # Icons
+  iconsax: ^0.0.8
+  cupertino_icons: ^1.0.6
+
+  # State Management
+  get: ^4.6.6
+  get_storage: ^2.1.1
+
+  # Product Specific
+  readmore: ^3.0.0
+  carousel_slider: ^5.0.0
+  flutter_rating_bar: ^4.0.1
+  capped_progress_indicator: ^0.0.2
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.1
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+  google_sign_in: ^6.2.1
+  flutter_facebook_auth: ^7.1.1
+
+  # Payment
+  flutter_paypal: ^0.2.1
+
+  #--------------- ./ PACKAGES END ------------------#
+
+  path: any
+  flutter_launcher_icons: ^0.14.3
+  dio: ^5.8.0+1
+  paymob_payment: ^0.0.1+1
+  webview_flutter: ^4.9.0
+  rename: ^3.1.0
+  firebase_messaging: ^16.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# ----------------- إعدادات أيقونة التطبيق -----------------
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logos/ToopSooq.png"
+  min_sdk_android: 21 
+  web:
+    generate: true
+    image_path: "assets/logos/ToopSooq.png"
+    background_color: "#ffffff"
+    theme_color: "#ffffff"
+  windows:
+    generate: true
+    image_path: "assets/logos/ToopSooq.png" 
+    icon_size: 48 
+  macos:
+    generate: true
+    image_path: "assets/logos/ToopSooq.png" 
+
+# ----------------- إعدادات شاشة البداية -----------------
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/logos/ToopSooq.png
+  android_12:
+    image: assets/logos/ToopSooq.png
+    color: "#ffffff"
+
+# ----------------- إعدادات المشروع الأساسية -----------------
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logos/
+    - assets/icons/brands/
+    - assets/images/content/
+    - assets/images/banners/
+    - assets/images/reviews/
+    - assets/images/products/
+    - assets/icons/categories/
+    - assets/images/animations/
+    - assets/icons/payment_methods/
+    - assets/images/on_boarding_images/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 800
